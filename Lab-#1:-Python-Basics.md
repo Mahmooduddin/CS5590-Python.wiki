@@ -15,8 +15,7 @@
 
 ### [Source code for task2](https://github.com/Mahmooduddin/CS5590-Python/blob/master/Lab1/SourceCode/Lab1-Task2.py)
 
-## Question 3: Write a Python program to find those numbers which are divisible by 5 and multiple of 2, between 700 and 
-1700.
+## Question 3: Write a Python program to find those numbers which are divisible by 5 and multiple of 2, between 700 and 1700.
 
 ## Solution:
 ![Screen shot for task3](https://github.com/Mahmooduddin/CS5590-Python/blob/master/Lab1/Documentation/Lab1_task3.png)
