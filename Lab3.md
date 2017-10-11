@@ -15,7 +15,7 @@
 6)Apply the accuracy
 7)Then apply RBF kernel instead of linear
 8)Report your view if changing the kernel affect the accuracy of your model
-## ![Task#3_Snap](https://github.com/Mahmooduddin/CS5590-Python/blob/master/Lab3/Documentation/Lab3_Task3.PNG)
+## ![Task#3_Snap]https://github.com/Mahmooduddin/CS5590-Python/blob/master/Lab3/Documentation/Lab3_Task3_update.PNG
 ## [Task#3_SourceCode](https://gist.github.com/Mahmooduddin/b55b277a30b1d738c5f71605200b1c52)
 
 # 4)Write a program  Take Input of the project isone text file. Use the simple approach below to summarize a text file:-Read the file-Using Lemmatization, apply lemmatization on the remaining words-Using POS, remove all the verbs-Calculate the word frequency of the remaining words-Choose top five words that has been repeated most-Go through the original text that you had in the file-Find all the sentences with those most repeated words-Extract those sentences and concatenate-Enjoy the summarization
